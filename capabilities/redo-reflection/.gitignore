@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+.venv/
+venv/
+
+# Local outputs and private data
+outputs/
+data/
+*.jsonl
+!tests/fixtures/*.jsonl
+*.log
+.env
+*.secrets.*
+
+# OS
+.DS_Store

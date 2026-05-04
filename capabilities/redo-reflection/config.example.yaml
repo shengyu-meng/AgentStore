@@ -1,0 +1,25 @@
+# Redo Reflection config example
+# v0 is proposal-only: it never creates cron jobs, skills, or external messages.
+
+source: hermes
+profile: default
+days: 1
+max_suggestions: 3
+output_dir: outputs
+
+privacy:
+  redact: true
+  max_snippet_chars: 180
+  include_raw_text: false
+
+thresholds:
+  min_score: 40
+  cooldown_days: 7
+
+categories:
+  cron: true
+  skill: true
+  workflow: true
+  wiki: true
+  proactive_question: true
+  rethink: true

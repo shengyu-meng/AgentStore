@@ -1,0 +1,4 @@
+{"id":"1","source":"demo","timestamp":"2026-05-04T08:00:00Z","kind":"message","title":"AI晨报","text":"每天帮我总结 AI 新闻并归档 wiki","actor":"user"}
+{"id":"2","source":"demo","timestamp":"2026-05-04T09:00:00Z","kind":"message","title":"早报","text":"每日早报可以变成 cron 定时任务","actor":"user"}
+{"id":"3","source":"demo","timestamp":"2026-05-04T10:00:00Z","kind":"message","title":"归档流程","text":"把这个想法整理成 wiki 和洞察卡","actor":"user"}
+{"id":"4","source":"demo","timestamp":"2026-05-04T11:00:00Z","kind":"message","title":"Skill 沉淀","text":"这个发布流程以后每次都按这个规则做，应该沉淀成 skill","actor":"user"}
