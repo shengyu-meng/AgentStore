@@ -7,6 +7,7 @@ This directory contains reusable Agent OS capabilities.
 ## Current
 
 - [`redo-reflection`](redo-reflection) — proposal-only reflection layer for discovering automation, skill, cron, workflow, wiki/archive, proactive-question, and rethink opportunities from agent conversations and action logs.
+- [`llm-wiki-manager`](llm-wiki-manager) — persistent interlinked Markdown wiki manager for Agent OS runtimes; inspired by Karpathy's LLM-Wiki pattern.
 
 ## Submission checklist
 

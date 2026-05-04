@@ -1,0 +1,29 @@
+name: llm-wiki-manager
+title: LLM Wiki Manager
+version: 0.1.0
+status: experimental
+category: memory-knowledge
+summary: Persistent interlinked Markdown wiki manager for Agent OS runtimes.
+inspired_by:
+  - "Karpathy's LLM-Wiki pattern"
+license: MIT
+author: Simon Meng + AgentStore contributors
+entrypoints:
+  skill: skills/llm-wiki-manager/SKILL.md
+files:
+  - README.md
+  - skills/llm-wiki-manager/SKILL.md
+  - templates/page.md
+  - templates/index.md
+  - templates/log.md
+  - examples/sample-source.md
+privacy:
+  private_by_default: true
+  public_examples_only: true
+  stores_external_data: false
+  requires_credentials: false
+safety:
+  - Do not upload private sources or wiki pages without explicit user request.
+  - Do not overwrite raw sources.
+  - Do not silently resolve contradictions.
+  - Do not expose private local paths, chat IDs, credentials, or personal memory.

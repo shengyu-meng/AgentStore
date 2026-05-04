@@ -38,6 +38,7 @@
 ### 当前收录
 
 - [`capabilities/redo-reflection`](capabilities/redo-reflection) — 一个轻量 Redo 反思层：从 Agent 对话和行动记录里发现可自动化、可技能化、可定时化、可归档化的机会。v0 默认只提建议，不自动执行副作用。
+- [`capabilities/llm-wiki-manager`](capabilities/llm-wiki-manager) — 一个持久化 Markdown 维基管理能力：把来源、对话和问题沉淀为带 `[[双链]]`、索引、日志、矛盾标记和来源引用的知识库。Inspired by Karpathy's LLM-Wiki pattern.
 
 ### 贡献方式
 
@@ -104,6 +105,7 @@ Software is no longer just a window. It is an installable pattern of behavior.
 ### Current capabilities
 
 - [`capabilities/redo-reflection`](capabilities/redo-reflection) — a lightweight Redo reflection layer that mines agent conversations and action logs for automation, skill, cron, workflow, wiki/archive, and rethink opportunities. v0 is proposal-only and does not execute side effects automatically.
+- [`capabilities/llm-wiki-manager`](capabilities/llm-wiki-manager) — a persistent Markdown wiki manager that turns sources, conversations, and questions into an indexed, logged, interlinked knowledge base with `[[wikilinks]]`, citations, and contradiction tracking. Inspired by Karpathy's LLM-Wiki pattern.
 
 ### Contributing
 
@@ -142,7 +144,8 @@ AgentStore/
 ├── README.md
 ├── capabilities/
 │   ├── README.md
-│   └── redo-reflection/
+│   ├── redo-reflection/
+│   └── llm-wiki-manager/
 └── docs/
     └── sanitization.md
 ```
